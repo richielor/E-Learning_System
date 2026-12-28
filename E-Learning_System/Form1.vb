@@ -1,29 +1,35 @@
-﻿Public Class Form1
+﻿Imports System.Data.SQLite
+Public Class Form1
     Private Sub TextBox1_TextChanged(sender As Object, e As EventArgs) Handles txtusername.TextChanged
 
     End Sub
 
-    Private Sub btnlogin_Click(sender As Object, e As EventArgs) Handles btnlogin.Click
-        If txtusername.Text = "Lecturer1" AndAlso txtpassword.Text = "lec@123" Then
-            Me.Hide()
-            Form2.ShowDialog()
-            Me.Show()
-            txtusername.Clear()
-            txtusername.Focus()
-            txtpassword.Clear()
+    Private Sub btnLogin_Click(sender As Object, e As EventArgs) Handles btnlogin.Click
+        Database.Setup()
+        Dim role As String = ""
 
-        ElseIf txtusername.Text = "Student" AndAlso txtpassword.Text = "Stud@123" Then
-            Form3.ShowDialog()
-            Me.Hide()
-            Me.Show()
+        Using con As New SQLiteConnection(Database.ConnString)
+            con.Open()
+            Using cmd As New SQLiteCommand("SELECT Role FROM Users WHERE Username=@u AND Password=@p", con)
+                cmd.Parameters.AddWithValue("@u", txtusername.Text.Trim())
+                cmd.Parameters.AddWithValue("@p", txtpassword.Text)
+                role = Convert.ToString(cmd.ExecuteScalar())
+            End Using
+        End Using
 
-            txtpassword.Clear()
-
-        Else
-            MessageBox.Show("Invalid UserName or Password")
-
-
+        If role = "" Then
+            MessageBox.Show("Wrong username or password.")
+            Return
         End If
+
+        Me.Hide()
+        If role = "Lecturer" Then
+            Form2.ShowDialog()
+        Else
+            Form3.ShowDialog()
+        End If
+        txtpassword.Clear()
+        Me.Show()
     End Sub
 
     Private Sub btnclose_Click(sender As Object, e As EventArgs) Handles btnclose.Click
