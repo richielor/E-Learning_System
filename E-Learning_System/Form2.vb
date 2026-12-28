@@ -59,4 +59,8 @@
     Private Sub Btnquize_Click(sender As Object, e As EventArgs) Handles Btnquize.Click
         Form4.ShowDialog()
     End Sub
+
+    Private Sub btnScores_Click(sender As Object, e As EventArgs) Handles btnScores.Click
+        ScoreForm.ShowDialog()
+    End Sub
 End Class

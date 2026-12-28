@@ -131,6 +131,12 @@
     <Compile Include="RegisterForm.vb">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Include="ScoreForm.Designer.vb">
+      <DependentUpon>ScoreForm.vb</DependentUpon>
+    </Compile>
+    <Compile Include="ScoreForm.vb">
+      <SubType>Form</SubType>
+    </Compile>
   </ItemGroup>
   <ItemGroup>
     <EmbeddedResource Include="Form1.resx">
@@ -156,6 +162,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="RegisterForm.resx">
       <DependentUpon>RegisterForm.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ScoreForm.resx">
+      <DependentUpon>ScoreForm.vb</DependentUpon>
     </EmbeddedResource>
   </ItemGroup>
   <ItemGroup>

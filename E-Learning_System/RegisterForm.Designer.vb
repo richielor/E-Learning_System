@@ -122,6 +122,7 @@ Partial Class RegisterForm
         Me.Controls.Add(Me.txtNewPassword)
         Me.Controls.Add(Me.txtNewUsername)
         Me.Name = "RegisterForm"
+        Me.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen
         Me.Text = "RegisterForm"
         Me.ResumeLayout(False)
         Me.PerformLayout()

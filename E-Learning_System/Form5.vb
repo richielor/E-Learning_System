@@ -1,4 +1,5 @@
-﻿Imports System.Security.Cryptography
+﻿Imports System.Data.SQLite
+Imports System.Security.Cryptography
 
 Public Class Form5
     Private questions() As String
@@ -47,7 +48,16 @@ Public Class Form5
             ShowQuestion()
         Else
             Dim result As String = "Score: " & score & "/" & questions.Length
-            IO.File.AppendAllText(IO.Path.Combine(Application.StartupPath, "progress.txt"), Date.Now.ToString() & " - " & result & Environment.NewLine)
+            Using con As New SQLiteConnection(Database.ConnString)
+                con.Open()
+                Using cmd As New SQLiteCommand("INSERT INTO Scores VALUES (@u, @s, @t, @d)", con)
+                    cmd.Parameters.AddWithValue("@u", Database.CurrentUser)
+                    cmd.Parameters.AddWithValue("@s", score)
+                    cmd.Parameters.AddWithValue("@t", questions.Length)
+                    cmd.Parameters.AddWithValue("@d", Date.Now.ToString("yyyy-MM-dd HH:mm"))
+                    cmd.ExecuteNonQuery()
+                End Using
+            End Using
             MessageBox.Show(result)
             Me.Close()
         End If
