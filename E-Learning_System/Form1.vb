@@ -44,4 +44,12 @@ Public Class Form1
 
         End If
     End Sub
+
+    Private Sub btnRegister_Click(sender As Object, e As EventArgs) 
+        RegisterForm.ShowDialog()
+    End Sub
+
+    Private Sub btnCreate_Click(sender As Object, e As EventArgs) Handles btnCreate.Click
+        RegisterForm.ShowDialog()
+    End Sub
 End Class
