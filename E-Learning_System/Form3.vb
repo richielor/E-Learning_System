@@ -1,4 +1,6 @@
-﻿Public Class Form3
+﻿Imports System.Data.SQLite
+
+Public Class Form3
     Private Sub Form3_Load(sender As Object, e As EventArgs) Handles MyBase.Load
         FirstMaterial.Items.Clear()
         Dim folder As String = IO.Path.Combine(Application.StartupPath, "Materials")
@@ -67,12 +69,21 @@
     End Sub
 
     Private Sub btnProgress_Click(sender As Object, e As EventArgs) Handles btnProgress.Click
-        Dim progressFile As String = IO.Path.Combine(Application.StartupPath, "progress.txt")
+        Dim report As String = ""
 
-        If IO.File.Exists(progressFile) Then
-            MessageBox.Show(IO.File.ReadAllText(progressFile), "My Progress")
-        Else
-            MessageBox.Show("No quiz taken yet.", "My Progress")
-        End If
+        Using con As New SQLiteConnection(Database.ConnString)
+            con.Open()
+            Using cmd As New SQLiteCommand("SELECT Score, Total, DateTaken FROM Scores WHERE Username=@u ORDER BY DateTaken DESC", con)
+                cmd.Parameters.AddWithValue("@u", Database.CurrentUser)
+                Using reader = cmd.ExecuteReader()
+                    While reader.Read()
+                        report &= reader("DateTaken").ToString() & " - Score: " & reader("Score").ToString() & "/" & reader("Total").ToString() & Environment.NewLine
+                    End While
+                End Using
+            End Using
+        End Using
+
+        If report = "" Then report = "No quiz taken yet."
+        MessageBox.Show(report, "My Progress")
     End Sub
 End Class
