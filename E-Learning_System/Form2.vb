@@ -63,4 +63,8 @@
     Private Sub btnScores_Click(sender As Object, e As EventArgs) Handles btnScores.Click
         ScoreForm.ShowDialog()
     End Sub
+
+    Private Sub btnGrade_Click(sender As Object, e As EventArgs) Handles btnGrade.Click
+        GradeForm.ShowDialog()
+    End Sub
 End Class

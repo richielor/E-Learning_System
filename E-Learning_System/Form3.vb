@@ -38,14 +38,25 @@ Public Class Form3
         End If
     End Sub
 
-    Private Sub Btnsubmit_Click(sender As Object, e As EventArgs) Handles Btnsubmit.Click
+    Private Sub BtnSubmit_Click(sender As Object, e As EventArgs) Handles Btnsubmit.Click
         Dim dialog As New OpenFileDialog()
         dialog.Title = "Choose your answer file"
 
         If dialog.ShowDialog() = DialogResult.OK Then
             Dim folder As String = IO.Path.Combine(Application.StartupPath, "Submissions")
             IO.Directory.CreateDirectory(folder)
-            IO.File.Copy(dialog.FileName, IO.Path.Combine(folder, "student_" & IO.Path.GetFileName(dialog.FileName)), True)
+            Dim fileName As String = Database.CurrentUser & "_" & IO.Path.GetFileName(dialog.FileName)
+            IO.File.Copy(dialog.FileName, IO.Path.Combine(folder, fileName), True)
+
+            Using con As New SQLiteConnection(Database.ConnString)
+                con.Open()
+                Using cmd As New SQLiteCommand("INSERT OR REPLACE INTO Submissions VALUES (@f, @u, '', '')", con)
+                    cmd.Parameters.AddWithValue("@f", fileName)
+                    cmd.Parameters.AddWithValue("@u", Database.CurrentUser)
+                    cmd.ExecuteNonQuery()
+                End Using
+            End Using
+
             MessageBox.Show("Work submitted.")
         End If
     End Sub
@@ -85,5 +96,22 @@ Public Class Form3
 
         If report = "" Then report = "No quiz taken yet."
         MessageBox.Show(report, "My Progress")
+    End Sub
+
+    Private Sub btnGrades_Click(sender As Object, e As EventArgs) Handles btnGrades.Click
+        Dim report As String = ""
+        Using con As New SQLiteConnection(Database.ConnString)
+            con.Open()
+            Using cmd As New SQLiteCommand("SELECT FileName, Grade, Feedback FROM Submissions WHERE Username=@u", con)
+                cmd.Parameters.AddWithValue("@u", Database.CurrentUser)
+                Using reader = cmd.ExecuteReader()
+                    While reader.Read()
+                        report &= reader("FileName").ToString() & vbCrLf & "Grade: " & reader("Grade").ToString() & vbCrLf & "Feedback: " & reader("Feedback").ToString() & vbCrLf & vbCrLf
+                    End While
+                End Using
+            End Using
+        End Using
+        If report = "" Then report = "No submissions yet."
+        MessageBox.Show(report, "My Grades")
     End Sub
 End Class

@@ -31,6 +31,7 @@ Partial Class Form3
         Me.Btnwatchvideo = New System.Windows.Forms.Button()
         Me.btnQuiz = New System.Windows.Forms.Button()
         Me.btnProgress = New System.Windows.Forms.Button()
+        Me.btnGrades = New System.Windows.Forms.Button()
         Me.SuspendLayout()
         '
         'Btnopen
@@ -113,11 +114,21 @@ Partial Class Form3
         Me.btnProgress.Text = "My Progress"
         Me.btnProgress.UseVisualStyleBackColor = True
         '
+        'btnGrades
+        '
+        Me.btnGrades.Location = New System.Drawing.Point(525, 181)
+        Me.btnGrades.Name = "btnGrades"
+        Me.btnGrades.Size = New System.Drawing.Size(75, 23)
+        Me.btnGrades.TabIndex = 7
+        Me.btnGrades.Text = "My Grades"
+        Me.btnGrades.UseVisualStyleBackColor = True
+        '
         'Form3
         '
         Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
         Me.ClientSize = New System.Drawing.Size(625, 329)
+        Me.Controls.Add(Me.btnGrades)
         Me.Controls.Add(Me.btnProgress)
         Me.Controls.Add(Me.btnQuiz)
         Me.Controls.Add(Me.Btnwatchvideo)
@@ -144,4 +155,5 @@ Partial Class Form3
     Friend WithEvents Btnwatchvideo As Button
     Friend WithEvents btnQuiz As Button
     Friend WithEvents btnProgress As Button
+    Friend WithEvents btnGrades As Button
 End Class
