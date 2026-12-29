@@ -30,6 +30,7 @@ Partial Class Form2
         Me.Btnlogout = New System.Windows.Forms.Button()
         Me.Btnviewsubmission = New System.Windows.Forms.Button()
         Me.btnScores = New System.Windows.Forms.Button()
+        Me.btnGrade = New System.Windows.Forms.Button()
         Me.SuspendLayout()
         '
         'Btnmaterial
@@ -104,12 +105,22 @@ Partial Class Form2
         Me.btnScores.Text = "View Scores"
         Me.btnScores.UseVisualStyleBackColor = True
         '
+        'btnGrade
+        '
+        Me.btnGrade.Location = New System.Drawing.Point(345, 296)
+        Me.btnGrade.Name = "btnGrade"
+        Me.btnGrade.Size = New System.Drawing.Size(75, 23)
+        Me.btnGrade.TabIndex = 5
+        Me.btnGrade.Text = "Grade Work"
+        Me.btnGrade.UseVisualStyleBackColor = True
+        '
         'Form2
         '
         Me.AcceptButton = Me.Btnlogout
         Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
         Me.ClientSize = New System.Drawing.Size(644, 331)
+        Me.Controls.Add(Me.btnGrade)
         Me.Controls.Add(Me.btnScores)
         Me.Controls.Add(Me.Btnviewsubmission)
         Me.Controls.Add(Me.Btnlogout)
@@ -133,4 +144,5 @@ Partial Class Form2
     Friend WithEvents Btnlogout As Button
     Friend WithEvents Btnviewsubmission As Button
     Friend WithEvents btnScores As Button
+    Friend WithEvents btnGrade As Button
 End Class

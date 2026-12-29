@@ -13,6 +13,7 @@ Module Database
             Dim sql As String =
                 "CREATE TABLE IF NOT EXISTS Users (Username TEXT PRIMARY KEY, Password TEXT, Role TEXT);" &
                 "CREATE TABLE IF NOT EXISTS Scores (Username TEXT, Score INTEGER, Total INTEGER, DateTaken TEXT);" &
+                "CREATE TABLE IF NOT EXISTS Submissions (FileName TEXT PRIMARY KEY, Username TEXT, Grade TEXT, Feedback TEXT);" &
                 "INSERT OR IGNORE INTO Users VALUES ('lecturer','1234','Lecturer');" &
                 "INSERT OR IGNORE INTO Users VALUES ('student','1234','Student');"
 
