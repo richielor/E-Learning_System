@@ -28,4 +28,8 @@
             MessageBox.Show("Quiz cleared.")
         End If
     End Sub
+
+    Private Sub Form4_Load(sender As Object, e As EventArgs) Handles MyBase.Load
+        Theme.Apply(Me)
+    End Sub
 End Class

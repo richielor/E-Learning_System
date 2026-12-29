@@ -32,4 +32,12 @@ Public Class RegisterForm
         MessageBox.Show("Account created. You can now log in.")
         Me.Close()
     End Sub
+
+    Private Sub RegisterForm_Load(sender As Object, e As EventArgs) Handles MyBase.Load
+        Theme.Apply(Me)
+    End Sub
+
+    Private Sub TextBox3_TextChanged(sender As Object, e As EventArgs) Handles txtConfirm.TextChanged
+
+    End Sub
 End Class

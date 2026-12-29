@@ -53,4 +53,8 @@ Public Class Form1
     Private Sub btnCreate_Click(sender As Object, e As EventArgs) Handles btnCreate.Click
         RegisterForm.ShowDialog()
     End Sub
+
+    Private Sub Form1_Load(sender As Object, e As EventArgs) Handles MyBase.Load
+        Theme.Apply(Me)
+    End Sub
 End Class

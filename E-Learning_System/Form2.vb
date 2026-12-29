@@ -96,4 +96,8 @@
     Private Sub btnAnnounce_Click(sender As Object, e As EventArgs) Handles btnAnnounce.Click
         AnnouncementForm.ShowDialog()
     End Sub
+
+    Private Sub Form2_Load(sender As Object, e As EventArgs) Handles MyBase.Load
+        Theme.Apply(Me)
+    End Sub
 End Class
