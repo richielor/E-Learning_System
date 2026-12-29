@@ -22,6 +22,7 @@ Public Class Form1
             Return
         End If
 
+        Database.CurrentUser = txtusername.Text.Trim()
         Me.Hide()
         If role = "Lecturer" Then
             Form2.ShowDialog()

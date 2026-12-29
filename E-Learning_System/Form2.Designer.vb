@@ -29,6 +29,7 @@ Partial Class Form2
         Me.Btnvideos = New System.Windows.Forms.Button()
         Me.Btnlogout = New System.Windows.Forms.Button()
         Me.Btnviewsubmission = New System.Windows.Forms.Button()
+        Me.btnScores = New System.Windows.Forms.Button()
         Me.SuspendLayout()
         '
         'Btnmaterial
@@ -94,12 +95,22 @@ Partial Class Form2
         Me.Btnviewsubmission.Text = "view Submission"
         Me.Btnviewsubmission.UseVisualStyleBackColor = True
         '
+        'btnScores
+        '
+        Me.btnScores.Location = New System.Drawing.Point(250, 296)
+        Me.btnScores.Name = "btnScores"
+        Me.btnScores.Size = New System.Drawing.Size(75, 23)
+        Me.btnScores.TabIndex = 4
+        Me.btnScores.Text = "View Scores"
+        Me.btnScores.UseVisualStyleBackColor = True
+        '
         'Form2
         '
         Me.AcceptButton = Me.Btnlogout
         Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
         Me.ClientSize = New System.Drawing.Size(644, 331)
+        Me.Controls.Add(Me.btnScores)
         Me.Controls.Add(Me.Btnviewsubmission)
         Me.Controls.Add(Me.Btnlogout)
         Me.Controls.Add(Me.Btnvideos)
@@ -121,4 +132,5 @@ Partial Class Form2
     Friend WithEvents Btnvideos As Button
     Friend WithEvents Btnlogout As Button
     Friend WithEvents Btnviewsubmission As Button
+    Friend WithEvents btnScores As Button
 End Class
