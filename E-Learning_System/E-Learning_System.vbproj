@@ -149,6 +149,7 @@
     <Compile Include="ScoreForm.vb">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Include="Theme.vb" />
   </ItemGroup>
   <ItemGroup>
     <EmbeddedResource Include="AnnouncementForm.resx">

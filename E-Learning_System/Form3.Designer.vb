@@ -33,11 +33,12 @@ Partial Class Form3
         Me.btnProgress = New System.Windows.Forms.Button()
         Me.btnGrades = New System.Windows.Forms.Button()
         Me.btnNews = New System.Windows.Forms.Button()
+        Me.Label2 = New System.Windows.Forms.Label()
         Me.SuspendLayout()
         '
         'Btnopen
         '
-        Me.Btnopen.Location = New System.Drawing.Point(40, 272)
+        Me.Btnopen.Location = New System.Drawing.Point(40, 283)
         Me.Btnopen.Name = "Btnopen"
         Me.Btnopen.Size = New System.Drawing.Size(106, 30)
         Me.Btnopen.TabIndex = 0
@@ -47,7 +48,7 @@ Partial Class Form3
         'FirstMaterial
         '
         Me.FirstMaterial.FormattingEnabled = True
-        Me.FirstMaterial.Location = New System.Drawing.Point(70, 34)
+        Me.FirstMaterial.Location = New System.Drawing.Point(74, 62)
         Me.FirstMaterial.Name = "FirstMaterial"
         Me.FirstMaterial.Size = New System.Drawing.Size(435, 212)
         Me.FirstMaterial.TabIndex = 1
@@ -55,7 +56,7 @@ Partial Class Form3
         'Label1
         '
         Me.Label1.AutoSize = True
-        Me.Label1.Location = New System.Drawing.Point(55, 18)
+        Me.Label1.Location = New System.Drawing.Point(51, 46)
         Me.Label1.Name = "Label1"
         Me.Label1.Size = New System.Drawing.Size(80, 13)
         Me.Label1.TabIndex = 2
@@ -63,7 +64,7 @@ Partial Class Form3
         '
         'Btnlogout
         '
-        Me.Btnlogout.Location = New System.Drawing.Point(438, 272)
+        Me.Btnlogout.Location = New System.Drawing.Point(438, 280)
         Me.Btnlogout.Name = "Btnlogout"
         Me.Btnlogout.Size = New System.Drawing.Size(100, 30)
         Me.Btnlogout.TabIndex = 0
@@ -72,7 +73,7 @@ Partial Class Form3
         '
         'Btnsubmit
         '
-        Me.Btnsubmit.Location = New System.Drawing.Point(178, 279)
+        Me.Btnsubmit.Location = New System.Drawing.Point(194, 287)
         Me.Btnsubmit.Name = "Btnsubmit"
         Me.Btnsubmit.Size = New System.Drawing.Size(65, 23)
         Me.Btnsubmit.TabIndex = 3
@@ -81,7 +82,7 @@ Partial Class Form3
         '
         'Btnview
         '
-        Me.Btnview.Location = New System.Drawing.Point(302, 279)
+        Me.Btnview.Location = New System.Drawing.Point(317, 287)
         Me.Btnview.Name = "Btnview"
         Me.Btnview.Size = New System.Drawing.Size(98, 23)
         Me.Btnview.TabIndex = 3
@@ -90,7 +91,7 @@ Partial Class Form3
         '
         'Btnwatchvideo
         '
-        Me.Btnwatchvideo.Location = New System.Drawing.Point(525, 34)
+        Me.Btnwatchvideo.Location = New System.Drawing.Point(527, 79)
         Me.Btnwatchvideo.Name = "Btnwatchvideo"
         Me.Btnwatchvideo.Size = New System.Drawing.Size(75, 23)
         Me.Btnwatchvideo.TabIndex = 4
@@ -99,7 +100,7 @@ Partial Class Form3
         '
         'btnQuiz
         '
-        Me.btnQuiz.Location = New System.Drawing.Point(525, 91)
+        Me.btnQuiz.Location = New System.Drawing.Point(527, 123)
         Me.btnQuiz.Name = "btnQuiz"
         Me.btnQuiz.Size = New System.Drawing.Size(75, 23)
         Me.btnQuiz.TabIndex = 5
@@ -108,7 +109,7 @@ Partial Class Form3
         '
         'btnProgress
         '
-        Me.btnProgress.Location = New System.Drawing.Point(525, 136)
+        Me.btnProgress.Location = New System.Drawing.Point(527, 163)
         Me.btnProgress.Name = "btnProgress"
         Me.btnProgress.Size = New System.Drawing.Size(75, 23)
         Me.btnProgress.TabIndex = 6
@@ -117,7 +118,7 @@ Partial Class Form3
         '
         'btnGrades
         '
-        Me.btnGrades.Location = New System.Drawing.Point(525, 181)
+        Me.btnGrades.Location = New System.Drawing.Point(527, 202)
         Me.btnGrades.Name = "btnGrades"
         Me.btnGrades.Size = New System.Drawing.Size(75, 23)
         Me.btnGrades.TabIndex = 7
@@ -126,18 +127,29 @@ Partial Class Form3
         '
         'btnNews
         '
-        Me.btnNews.Location = New System.Drawing.Point(515, 223)
+        Me.btnNews.Location = New System.Drawing.Point(515, 241)
         Me.btnNews.Name = "btnNews"
         Me.btnNews.Size = New System.Drawing.Size(98, 23)
         Me.btnNews.TabIndex = 8
         Me.btnNews.Text = "Announcements"
         Me.btnNews.UseVisualStyleBackColor = True
         '
+        'Label2
+        '
+        Me.Label2.AutoSize = True
+        Me.Label2.Font = New System.Drawing.Font("Segoe UI", 15.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label2.Location = New System.Drawing.Point(171, 9)
+        Me.Label2.Name = "Label2"
+        Me.Label2.Size = New System.Drawing.Size(244, 30)
+        Me.Label2.TabIndex = 9
+        Me.Label2.Text = "STUDENT DASHBOARD"
+        '
         'Form3
         '
         Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
         Me.ClientSize = New System.Drawing.Size(625, 329)
+        Me.Controls.Add(Me.Label2)
         Me.Controls.Add(Me.btnNews)
         Me.Controls.Add(Me.btnGrades)
         Me.Controls.Add(Me.btnProgress)
@@ -168,4 +180,5 @@ Partial Class Form3
     Friend WithEvents btnProgress As Button
     Friend WithEvents btnGrades As Button
     Friend WithEvents btnNews As Button
+    Friend WithEvents Label2 As Label
 End Class

@@ -40,7 +40,7 @@ Partial Class Form5
         '
         'Btnnext
         '
-        Me.Btnnext.Location = New System.Drawing.Point(327, 236)
+        Me.Btnnext.Location = New System.Drawing.Point(256, 192)
         Me.Btnnext.Name = "Btnnext"
         Me.Btnnext.Size = New System.Drawing.Size(75, 23)
         Me.Btnnext.TabIndex = 1
@@ -85,7 +85,7 @@ Partial Class Form5
         Me.AcceptButton = Me.Btnnext
         Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
-        Me.ClientSize = New System.Drawing.Size(451, 286)
+        Me.ClientSize = New System.Drawing.Size(452, 258)
         Me.Controls.Add(Me.rbC)
         Me.Controls.Add(Me.rbB)
         Me.Controls.Add(Me.rbA)

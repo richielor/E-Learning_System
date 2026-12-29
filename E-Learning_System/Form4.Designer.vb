@@ -35,19 +35,20 @@ Partial Class Form4
         Me.Label5 = New System.Windows.Forms.Label()
         Me.btnDone = New System.Windows.Forms.Button()
         Me.btnClear = New System.Windows.Forms.Button()
+        Me.Label6 = New System.Windows.Forms.Label()
         Me.SuspendLayout()
         '
         'txtQuestion
         '
-        Me.txtQuestion.Location = New System.Drawing.Point(93, 16)
+        Me.txtQuestion.Location = New System.Drawing.Point(93, 60)
         Me.txtQuestion.Name = "txtQuestion"
-        Me.txtQuestion.Size = New System.Drawing.Size(153, 20)
+        Me.txtQuestion.Size = New System.Drawing.Size(264, 20)
         Me.txtQuestion.TabIndex = 0
         '
         'Label1
         '
         Me.Label1.AutoSize = True
-        Me.Label1.Location = New System.Drawing.Point(24, 19)
+        Me.Label1.Location = New System.Drawing.Point(59, 44)
         Me.Label1.Name = "Label1"
         Me.Label1.Size = New System.Drawing.Size(52, 13)
         Me.Label1.TabIndex = 1
@@ -58,14 +59,14 @@ Partial Class Form4
         Me.cboAnswer.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList
         Me.cboAnswer.FormattingEnabled = True
         Me.cboAnswer.Items.AddRange(New Object() {"A", "B", "C"})
-        Me.cboAnswer.Location = New System.Drawing.Point(93, 217)
+        Me.cboAnswer.Location = New System.Drawing.Point(93, 276)
         Me.cboAnswer.Name = "cboAnswer"
-        Me.cboAnswer.Size = New System.Drawing.Size(121, 21)
+        Me.cboAnswer.Size = New System.Drawing.Size(110, 21)
         Me.cboAnswer.TabIndex = 2
         '
         'Button1
         '
-        Me.Button1.Location = New System.Drawing.Point(36, 276)
+        Me.Button1.Location = New System.Drawing.Point(31, 310)
         Me.Button1.Name = "Button1"
         Me.Button1.Size = New System.Drawing.Size(75, 23)
         Me.Button1.TabIndex = 3
@@ -74,29 +75,29 @@ Partial Class Form4
         '
         'txtA
         '
-        Me.txtA.Location = New System.Drawing.Point(93, 63)
+        Me.txtA.Location = New System.Drawing.Point(93, 116)
         Me.txtA.Name = "txtA"
-        Me.txtA.Size = New System.Drawing.Size(153, 20)
+        Me.txtA.Size = New System.Drawing.Size(264, 20)
         Me.txtA.TabIndex = 0
         '
         'txtB
         '
-        Me.txtB.Location = New System.Drawing.Point(93, 112)
+        Me.txtB.Location = New System.Drawing.Point(93, 169)
         Me.txtB.Name = "txtB"
-        Me.txtB.Size = New System.Drawing.Size(153, 20)
+        Me.txtB.Size = New System.Drawing.Size(264, 20)
         Me.txtB.TabIndex = 0
         '
         'txtC
         '
-        Me.txtC.Location = New System.Drawing.Point(93, 162)
+        Me.txtC.Location = New System.Drawing.Point(93, 230)
         Me.txtC.Name = "txtC"
-        Me.txtC.Size = New System.Drawing.Size(153, 20)
+        Me.txtC.Size = New System.Drawing.Size(256, 20)
         Me.txtC.TabIndex = 0
         '
         'Label2
         '
         Me.Label2.AutoSize = True
-        Me.Label2.Location = New System.Drawing.Point(24, 70)
+        Me.Label2.Location = New System.Drawing.Point(59, 100)
         Me.Label2.Name = "Label2"
         Me.Label2.Size = New System.Drawing.Size(48, 13)
         Me.Label2.TabIndex = 1
@@ -105,7 +106,7 @@ Partial Class Form4
         'Label3
         '
         Me.Label3.AutoSize = True
-        Me.Label3.Location = New System.Drawing.Point(24, 119)
+        Me.Label3.Location = New System.Drawing.Point(59, 153)
         Me.Label3.Name = "Label3"
         Me.Label3.Size = New System.Drawing.Size(48, 13)
         Me.Label3.TabIndex = 1
@@ -114,7 +115,7 @@ Partial Class Form4
         'Label4
         '
         Me.Label4.AutoSize = True
-        Me.Label4.Location = New System.Drawing.Point(24, 169)
+        Me.Label4.Location = New System.Drawing.Point(59, 215)
         Me.Label4.Name = "Label4"
         Me.Label4.Size = New System.Drawing.Size(48, 13)
         Me.Label4.TabIndex = 1
@@ -123,7 +124,7 @@ Partial Class Form4
         'Label5
         '
         Me.Label5.AutoSize = True
-        Me.Label5.Location = New System.Drawing.Point(5, 225)
+        Me.Label5.Location = New System.Drawing.Point(107, 260)
         Me.Label5.Name = "Label5"
         Me.Label5.Size = New System.Drawing.Size(82, 13)
         Me.Label5.TabIndex = 1
@@ -131,7 +132,7 @@ Partial Class Form4
         '
         'btnDone
         '
-        Me.btnDone.Location = New System.Drawing.Point(233, 276)
+        Me.btnDone.Location = New System.Drawing.Point(226, 311)
         Me.btnDone.Name = "btnDone"
         Me.btnDone.Size = New System.Drawing.Size(75, 23)
         Me.btnDone.TabIndex = 4
@@ -140,19 +141,30 @@ Partial Class Form4
         '
         'btnClear
         '
-        Me.btnClear.Location = New System.Drawing.Point(139, 276)
+        Me.btnClear.Location = New System.Drawing.Point(128, 310)
         Me.btnClear.Name = "btnClear"
         Me.btnClear.Size = New System.Drawing.Size(75, 23)
         Me.btnClear.TabIndex = 5
         Me.btnClear.Text = "Clear"
         Me.btnClear.UseVisualStyleBackColor = True
         '
+        'Label6
+        '
+        Me.Label6.AutoSize = True
+        Me.Label6.Font = New System.Drawing.Font("Ravie", 15.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label6.Location = New System.Drawing.Point(171, 9)
+        Me.Label6.Name = "Label6"
+        Me.Label6.Size = New System.Drawing.Size(83, 30)
+        Me.Label6.TabIndex = 6
+        Me.Label6.Text = "QUIZ"
+        '
         'Form4
         '
         Me.AcceptButton = Me.Button1
         Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
-        Me.ClientSize = New System.Drawing.Size(620, 338)
+        Me.ClientSize = New System.Drawing.Size(509, 376)
+        Me.Controls.Add(Me.Label6)
         Me.Controls.Add(Me.btnClear)
         Me.Controls.Add(Me.btnDone)
         Me.Controls.Add(Me.Button1)
@@ -187,4 +199,5 @@ Partial Class Form4
     Friend WithEvents Label5 As Label
     Friend WithEvents btnDone As Button
     Friend WithEvents btnClear As Button
+    Friend WithEvents Label6 As Label
 End Class

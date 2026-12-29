@@ -33,6 +33,7 @@ Partial Class Form2
         Me.btnGrade = New System.Windows.Forms.Button()
         Me.btnDelete = New System.Windows.Forms.Button()
         Me.btnAnnounce = New System.Windows.Forms.Button()
+        Me.Label2 = New System.Windows.Forms.Label()
         Me.SuspendLayout()
         '
         'Btnmaterial
@@ -47,7 +48,7 @@ Partial Class Form2
         'Label1
         '
         Me.Label1.AutoSize = True
-        Me.Label1.Location = New System.Drawing.Point(331, 24)
+        Me.Label1.Location = New System.Drawing.Point(295, 47)
         Me.Label1.Name = "Label1"
         Me.Label1.Size = New System.Drawing.Size(125, 13)
         Me.Label1.TabIndex = 2
@@ -64,7 +65,7 @@ Partial Class Form2
         '
         'Btnquize
         '
-        Me.Btnquize.Location = New System.Drawing.Point(405, 195)
+        Me.Btnquize.Location = New System.Drawing.Point(405, 182)
         Me.Btnquize.Name = "Btnquize"
         Me.Btnquize.Size = New System.Drawing.Size(152, 68)
         Me.Btnquize.TabIndex = 1
@@ -73,7 +74,7 @@ Partial Class Form2
         '
         'Btnvideos
         '
-        Me.Btnvideos.Location = New System.Drawing.Point(142, 195)
+        Me.Btnvideos.Location = New System.Drawing.Point(142, 182)
         Me.Btnvideos.Name = "Btnvideos"
         Me.Btnvideos.Size = New System.Drawing.Size(154, 68)
         Me.Btnvideos.TabIndex = 1
@@ -82,7 +83,7 @@ Partial Class Form2
         '
         'Btnlogout
         '
-        Me.Btnlogout.Location = New System.Drawing.Point(521, 297)
+        Me.Btnlogout.Location = New System.Drawing.Point(557, 294)
         Me.Btnlogout.Name = "Btnlogout"
         Me.Btnlogout.Size = New System.Drawing.Size(75, 25)
         Me.Btnlogout.TabIndex = 1
@@ -91,7 +92,7 @@ Partial Class Form2
         '
         'Btnviewsubmission
         '
-        Me.Btnviewsubmission.Location = New System.Drawing.Point(122, 296)
+        Me.Btnviewsubmission.Location = New System.Drawing.Point(185, 293)
         Me.Btnviewsubmission.Name = "Btnviewsubmission"
         Me.Btnviewsubmission.Size = New System.Drawing.Size(96, 23)
         Me.Btnviewsubmission.TabIndex = 3
@@ -100,7 +101,7 @@ Partial Class Form2
         '
         'btnScores
         '
-        Me.btnScores.Location = New System.Drawing.Point(250, 296)
+        Me.btnScores.Location = New System.Drawing.Point(286, 306)
         Me.btnScores.Name = "btnScores"
         Me.btnScores.Size = New System.Drawing.Size(75, 23)
         Me.btnScores.TabIndex = 4
@@ -109,7 +110,7 @@ Partial Class Form2
         '
         'btnGrade
         '
-        Me.btnGrade.Location = New System.Drawing.Point(345, 296)
+        Me.btnGrade.Location = New System.Drawing.Point(367, 293)
         Me.btnGrade.Name = "btnGrade"
         Me.btnGrade.Size = New System.Drawing.Size(75, 23)
         Me.btnGrade.TabIndex = 5
@@ -118,7 +119,7 @@ Partial Class Form2
         '
         'btnDelete
         '
-        Me.btnDelete.Location = New System.Drawing.Point(426, 296)
+        Me.btnDelete.Location = New System.Drawing.Point(446, 273)
         Me.btnDelete.Name = "btnDelete"
         Me.btnDelete.Size = New System.Drawing.Size(75, 23)
         Me.btnDelete.TabIndex = 6
@@ -127,12 +128,22 @@ Partial Class Form2
         '
         'btnAnnounce
         '
-        Me.btnAnnounce.Location = New System.Drawing.Point(12, 297)
+        Me.btnAnnounce.Location = New System.Drawing.Point(95, 273)
         Me.btnAnnounce.Name = "btnAnnounce"
         Me.btnAnnounce.Size = New System.Drawing.Size(91, 20)
         Me.btnAnnounce.TabIndex = 7
         Me.btnAnnounce.Text = "Announcement"
         Me.btnAnnounce.UseVisualStyleBackColor = True
+        '
+        'Label2
+        '
+        Me.Label2.AutoSize = True
+        Me.Label2.Font = New System.Drawing.Font("Segoe UI", 15.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label2.Location = New System.Drawing.Point(219, 9)
+        Me.Label2.Name = "Label2"
+        Me.Label2.Size = New System.Drawing.Size(251, 30)
+        Me.Label2.TabIndex = 8
+        Me.Label2.Text = "LECTURER DASHBOARD"
         '
         'Form2
         '
@@ -140,6 +151,7 @@ Partial Class Form2
         Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
         Me.ClientSize = New System.Drawing.Size(644, 331)
+        Me.Controls.Add(Me.Label2)
         Me.Controls.Add(Me.btnAnnounce)
         Me.Controls.Add(Me.btnDelete)
         Me.Controls.Add(Me.btnGrade)
@@ -169,4 +181,5 @@ Partial Class Form2
     Friend WithEvents btnGrade As Button
     Friend WithEvents btnDelete As Button
     Friend WithEvents btnAnnounce As Button
+    Friend WithEvents Label2 As Label
 End Class

@@ -7,6 +7,7 @@ Public Class Form5
     Private score As Integer
 
     Private Sub Form5_Load(sender As Object, e As EventArgs) Handles MyBase.Load
+        Theme.Apply(Me)
         Dim path As String = IO.Path.Combine(Application.StartupPath, "quiz.txt")
         If Not IO.File.Exists(path) Then
             MessageBox.Show("No quiz yet.")
