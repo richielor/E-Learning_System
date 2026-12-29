@@ -92,4 +92,8 @@
             MessageBox.Show("File deleted.")
         End If
     End Sub
+
+    Private Sub btnAnnounce_Click(sender As Object, e As EventArgs) Handles btnAnnounce.Click
+        AnnouncementForm.ShowDialog()
+    End Sub
 End Class

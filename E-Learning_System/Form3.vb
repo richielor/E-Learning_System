@@ -114,4 +114,22 @@ Public Class Form3
         If report = "" Then report = "No submissions yet."
         MessageBox.Show(report, "My Grades")
     End Sub
+
+    Private Sub btnNews_Click(sender As Object, e As EventArgs) Handles btnNews.Click
+        Dim report As String = ""
+
+        Using con As New SQLiteConnection(Database.ConnString)
+            con.Open()
+            Using cmd As New SQLiteCommand("SELECT Message, DatePosted FROM Announcements ORDER BY DatePosted DESC LIMIT 10", con)
+                Using reader = cmd.ExecuteReader()
+                    While reader.Read()
+                        report &= reader("DatePosted").ToString() & vbCrLf & reader("Message").ToString() & vbCrLf & vbCrLf
+                    End While
+                End Using
+            End Using
+        End Using
+
+        If report = "" Then report = "No announcements yet."
+        MessageBox.Show(report, "Announcements")
+    End Sub
 End Class
