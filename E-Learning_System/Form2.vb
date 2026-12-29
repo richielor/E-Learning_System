@@ -67,4 +67,29 @@
     Private Sub btnGrade_Click(sender As Object, e As EventArgs) Handles btnGrade.Click
         GradeForm.ShowDialog()
     End Sub
+
+    Private Sub btnDelete_Click(sender As Object, e As EventArgs) Handles btnDelete.Click
+        Dim dialog As New OpenFileDialog()
+        dialog.Title = "Choose a file to delete"
+        dialog.InitialDirectory = Application.StartupPath
+
+        If dialog.ShowDialog() <> DialogResult.OK Then Return
+
+        Dim parent As String = IO.Path.GetDirectoryName(dialog.FileName)
+        Dim allowed As Boolean = False
+
+        For Each name As String In {"Materials", "Videos", "Assignments"}
+            If String.Equals(parent, IO.Path.Combine(Application.StartupPath, name), StringComparison.OrdinalIgnoreCase) Then allowed = True
+        Next
+
+        If Not allowed Then
+            MessageBox.Show("Only files in Materials, Videos or Assignments can be deleted.")
+            Return
+        End If
+
+        If MessageBox.Show("Delete " & IO.Path.GetFileName(dialog.FileName) & "?", "Confirm", MessageBoxButtons.YesNo) = DialogResult.Yes Then
+            IO.File.Delete(dialog.FileName)
+            MessageBox.Show("File deleted.")
+        End If
+    End Sub
 End Class
