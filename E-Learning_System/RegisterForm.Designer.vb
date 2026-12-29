@@ -109,6 +109,7 @@ Partial Class RegisterForm
         '
         'RegisterForm
         '
+        Me.AcceptButton = Me.btnCreate
         Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
         Me.ClientSize = New System.Drawing.Size(413, 220)

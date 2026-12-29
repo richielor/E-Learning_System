@@ -78,6 +78,12 @@
     <Import Include="System.Threading.Tasks" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="AnnouncementForm.Designer.vb">
+      <DependentUpon>AnnouncementForm.vb</DependentUpon>
+    </Compile>
+    <Compile Include="AnnouncementForm.vb">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Include="Database.vb" />
     <Compile Include="Form1.vb">
       <SubType>Form</SubType>
@@ -145,6 +151,9 @@
     </Compile>
   </ItemGroup>
   <ItemGroup>
+    <EmbeddedResource Include="AnnouncementForm.resx">
+      <DependentUpon>AnnouncementForm.vb</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="Form1.resx">
       <DependentUpon>Form1.vb</DependentUpon>
     </EmbeddedResource>

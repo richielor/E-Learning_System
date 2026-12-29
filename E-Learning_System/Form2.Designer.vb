@@ -32,6 +32,7 @@ Partial Class Form2
         Me.btnScores = New System.Windows.Forms.Button()
         Me.btnGrade = New System.Windows.Forms.Button()
         Me.btnDelete = New System.Windows.Forms.Button()
+        Me.btnAnnounce = New System.Windows.Forms.Button()
         Me.SuspendLayout()
         '
         'Btnmaterial
@@ -124,12 +125,22 @@ Partial Class Form2
         Me.btnDelete.Text = "Delete Files"
         Me.btnDelete.UseVisualStyleBackColor = True
         '
+        'btnAnnounce
+        '
+        Me.btnAnnounce.Location = New System.Drawing.Point(12, 297)
+        Me.btnAnnounce.Name = "btnAnnounce"
+        Me.btnAnnounce.Size = New System.Drawing.Size(91, 20)
+        Me.btnAnnounce.TabIndex = 7
+        Me.btnAnnounce.Text = "Announcement"
+        Me.btnAnnounce.UseVisualStyleBackColor = True
+        '
         'Form2
         '
         Me.AcceptButton = Me.Btnlogout
         Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
         Me.ClientSize = New System.Drawing.Size(644, 331)
+        Me.Controls.Add(Me.btnAnnounce)
         Me.Controls.Add(Me.btnDelete)
         Me.Controls.Add(Me.btnGrade)
         Me.Controls.Add(Me.btnScores)
@@ -157,4 +168,5 @@ Partial Class Form2
     Friend WithEvents btnScores As Button
     Friend WithEvents btnGrade As Button
     Friend WithEvents btnDelete As Button
+    Friend WithEvents btnAnnounce As Button
 End Class
